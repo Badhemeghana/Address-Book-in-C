@@ -1,6 +1,4 @@
 /*
-NAME : B.MEGHANA
-START DATE:19-11-2026 TO END DATE:03-12-2026
 PROJECT NAME:ADDRESS BOOK
 PROJECT DESCRIPTION: Developed a menu-driven Address Book application using C to manage contacts with Create,Search,Edit,Delete,and Sort functionalities. Implemented input validation,duplicate checking,string manipulation,and CSV file handling for data storage and retrieval.
 Technologies: C, Structures, Pointers, Arrays, Strings, Functions, File Handling.
